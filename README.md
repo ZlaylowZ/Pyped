@@ -1,2 +1,2 @@
 # Pyped
-DeFi DD Playform
+DeFi DD Platform
